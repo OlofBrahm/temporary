@@ -1,0 +1,14 @@
+C:\Users\Fyrisbytes.Bokningssystem-master\obj\Debug\net8.0\bokningssystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fyrisbytes.Bokningssystem-master\obj\Debug\net8.0\bokningssystem.AssemblyInfoInputs.cache
+C:\Users\Fyrisbytes.Bokningssystem-master\obj\Debug\net8.0\bokningssystem.AssemblyInfo.cs
+C:\Users\Fyrisbytes.Bokningssystem-master\obj\Debug\net8.0\bokningssystem.csproj.CoreCompileInputs.cache
+C:\Users\Fyrisbytes.Bokningssystem-master\bin\Debug\net8.0\bokningssystem.exe
+C:\Users\Fyrisbytes.Bokningssystem-master\bin\Debug\net8.0\bokningssystem.deps.json
+C:\Users\Fyrisbytes.Bokningssystem-master\bin\Debug\net8.0\bokningssystem.runtimeconfig.json
+C:\Users\Fyrisbytes.Bokningssystem-master\bin\Debug\net8.0\bokningssystem.dll
+C:\Users\Fyrisbytes.Bokningssystem-master\bin\Debug\net8.0\bokningssystem.pdb
+C:\Users\Fyrisbytes.Bokningssystem-master\obj\Debug\net8.0\bokningssystem.dll
+C:\Users\Fyrisbytes.Bokningssystem-master\obj\Debug\net8.0\refint\bokningssystem.dll
+C:\Users\Fyrisbytes.Bokningssystem-master\obj\Debug\net8.0\bokningssystem.pdb
+C:\Users\Fyrisbytes.Bokningssystem-master\obj\Debug\net8.0\bokningssystem.genruntimeconfig.cache
+C:\Users\Fyrisbytes.Bokningssystem-master\obj\Debug\net8.0\ref\bokningssystem.dll
